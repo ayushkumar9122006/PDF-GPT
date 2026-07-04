@@ -80,7 +80,7 @@ PDF-GPT/
 ### ✅ 1. Clone Repository
 
 ```bash
-git clone https://github.com/Amrita2501/PDF-GPT.git
+git clone https://github.com/ayushkumar9122006/PDF-GPT.git
 cd PDF-GPT
 ```
 
