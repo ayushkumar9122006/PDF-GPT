@@ -1277,18 +1277,7 @@ PDF-GPT Architecture:
 
 ---
 
-## 🤝 Contributing
 
-We welcome contributions from the community! Please read our [Contributing Guidelines](#-development--contribution) for details on how to submit pull requests, report issues, and contribute to the project.
-
-### 🙋‍♂️ Getting Help
-
-- **📖 Documentation**: Check this README and inline code comments
-- **🐛 Issues**: [GitHub Issues](https://github.com/rajm012/PDF-GPT/issues) for bug reports and feature requests
-- **💬 Discussions**: [GitHub Discussions](https://github.com/rajm012/PDF-GPT/discussions) for questions and ideas
-- **📧 Contact**: [rajm012@github.com](mailto:rajm012@github.com) for direct communication
-
----
 
 ## 📄 License
 
