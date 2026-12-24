@@ -80,7 +80,7 @@ PDF-GPT/
 ### ✅ 1. Clone Repository
 
 ```bash
-git clone https://github.com/Amrita2501/PDF-GPT.git
+git clone https://github.com/ayushkumar9122006/PDF-GPT.git
 cd PDF-GPT
 ```
 
@@ -1277,18 +1277,6 @@ PDF-GPT Architecture:
 
 ---
 
-## 🤝 Contributing
-
-We welcome contributions from the community! Please read our [Contributing Guidelines](#-development--contribution) for details on how to submit pull requests, report issues, and contribute to the project.
-
-### 🙋‍♂️ Getting Help
-
-- **📖 Documentation**: Check this README and inline code comments
-- **🐛 Issues**: [GitHub Issues](https://github.com/rajm012/PDF-GPT/issues) for bug reports and feature requests
-- **💬 Discussions**: [GitHub Discussions](https://github.com/rajm012/PDF-GPT/discussions) for questions and ideas
-- **📧 Contact**: [rajm012@github.com](mailto:rajm012@github.com) for direct communication
-
----
 
 ## 📄 License
 
@@ -1355,14 +1343,6 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ---
 
-## 📈 Project Status
-
-[![GitHub stars](https://img.shields.io/github/stars/rajm012/PDF-GPT?style=social)](https://github.com/rajm012/PDF-GPT/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/rajm012/PDF-GPT?style=social)](https://github.com/rajm012/PDF-GPT/network/members)
-[![GitHub issues](https://img.shields.io/github/issues/rajm012/PDF-GPT)](https://github.com/rajm012/PDF-GPT/issues)
-[![GitHub license](https://img.shields.io/github/license/rajm012/PDF-GPT)](https://github.com/rajm012/PDF-GPT/blob/main/LICENSE)
-[![GitHub last commit](https://img.shields.io/github/last-commit/rajm012/PDF-GPT)](https://github.com/rajm012/PDF-GPT/commits/main)
-
 ### 📊 Current Metrics:
 - **Version**: 1.0.0
 - **Python**: 3.9+
@@ -1373,5 +1353,4 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ---
 
-*Made with ❤️ by [Amrita2501](https://github.com/Amrita2501/PDF-GPT) and the open source community*
 
