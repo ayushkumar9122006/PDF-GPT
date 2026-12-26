@@ -1,0 +1,14 @@
+[server]
+# Streamlit listens on every network interface unless told otherwise.
+address = "127.0.0.1"
+port = 8501
+# MB. Keep in step with MAX_FILE_SIZE in config.toml.
+maxUploadSize = 50
+
+[client]
+# Hide the "Deploy" button.
+toolbarMode = "minimal"
+
+[browser]
+# Streamlit sends usage statistics to its developers by default.
+gatherUsageStats = false
