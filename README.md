@@ -3,6 +3,7 @@
 **Ask questions about your PDFs and get answers with page references, from a language model running on your own machine.**
 
 [![CI](https://github.com/ayushkumar9122006/PDF-GPT/actions/workflows/ci.yml/badge.svg)](https://github.com/ayushkumar9122006/PDF-GPT/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 ![Flask](https://img.shields.io/badge/backend-Flask-black)
 ![Streamlit](https://img.shields.io/badge/frontend-Streamlit-red)
@@ -136,6 +137,7 @@ PDF-GPT/
 ├── logs/                    Backend log (not in Git)
 ├── .streamlit/config.toml   Streamlit address, upload limit, telemetry off
 ├── .env.example             Template for local overrides
+├── LICENSE                  MIT License
 └── .github/workflows/ci.yml Lint and test workflow
 ```
 
@@ -324,7 +326,7 @@ Bug reports and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md
 
 ## License
 
-This repository does not currently include a license, so no permission to reuse the code is granted beyond what GitHub's terms allow.
+PDF-GPT is released under the [MIT License](LICENSE). Its dependencies have their own licenses. In particular, PyMuPDF is available under the AGPL or a commercial license, which matters if you distribute an application that includes it or offer one over a network.
 
 ## Acknowledgements
 

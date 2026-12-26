@@ -31,6 +31,7 @@
 - Validation of settings, `.env` support, and the settings `TOP_K`, `NUM_CTX`, `OLLAMA_TIMEOUT`, `FLASK_DEBUG` and `CORS_ORIGINS`.
 - Automatic rebuild of a missing, damaged or outdated FAISS index.
 - Tests, linting, a CI workflow and documentation.
+- MIT License.
 
 ### Changed
 
