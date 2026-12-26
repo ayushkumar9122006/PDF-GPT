@@ -46,7 +46,7 @@
 - Settings that had no effect, including rate limiting, metrics, workers and `SECRET_KEY`.
 - Unused dependencies: LangChain, ChromaDB, pandas, tiktoken, toml and the Ollama Python package.
 - Unused functions for summaries, key points and study questions, which no endpoint called.
-- README sections about features that did not exist, and links and badges that pointed to `rajm012/PDF-GPT`.
+- README sections about features that did not exist, and incorrect repository links and badges.
 
 ### Upgrading from 1.0
 
