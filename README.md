@@ -10,7 +10,7 @@
 ![FAISS](https://img.shields.io/badge/vector%20search-FAISS-blue)
 ![Ollama](https://img.shields.io/badge/LLM-Ollama-lightgrey)
 
-[Features](#key-features) · [Walkthrough](#walkthrough) · [Architecture](#system-architecture) · [Installation](#installation-and-setup) · [Usage](#usage-guide) · [API](#api-documentation) · [Testing](#testing) · [Limitations](#limitations)
+[Features](#key-features) · [Walkthrough](#walkthrough) · [Architecture](#system-architecture) · [Workflow](#rag-workflow) · [Installation](#installation-and-setup) · [Usage](#usage-guide) · [API](#api-documentation) · [Testing](#testing) · [Limitations](#limitations) · [Contributing](#contributing) · [Author](#author)
 
 ## Overview
 
@@ -73,7 +73,9 @@ flowchart LR
 
 The frontend only talks to the backend's REST API, so the API can be used without it. [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) covers data flow, persistence and error handling.
 
-## RAG Pipeline
+## RAG Workflow
+
+A PDF is indexed once. Every question then runs through the answering half of the diagram.
 
 ```mermaid
 flowchart TD
@@ -343,7 +345,15 @@ Ideas, none of them implemented:
 
 ## Contributing
 
-Bug reports and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
+Bug reports and pull requests are welcome.
+
+1. Fork the repository and create a branch, such as `fix/page-detection`.
+2. Install the development tools with `pip install -r requirements-dev.txt`.
+3. Make one focused change, with a test if it fixes a bug.
+4. Run `ruff check .`, `ruff format .` and `pytest`. GitHub Actions runs the same checks on every pull request.
+5. Open a pull request that explains what changed and why.
+
+[CONTRIBUTING.md](CONTRIBUTING.md) has the full guidelines, and [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) explains the tests and debugging.
 
 ## Author
 
