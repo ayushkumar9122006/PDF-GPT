@@ -274,6 +274,15 @@ One end-to-end test uses the real embedding model and a running Ollama:
 pytest -m integration
 ```
 
+### What has been checked
+
+These are functional checks on a 4-core Linux machine without a GPU, not benchmarks:
+
+- **Models.** The integration test passes with `llama3` (8B) and `qwen2.5:3b`. On 16 questions about a three-page sample document, six of which the document does not answer, `llama3` got all 16 right and `qwen2.5:3b` got 15.
+- **Large files.** A generated 1000-page PDF (3000 chunks) was indexed in about 25 seconds. Retrieving the one page that held the answer took under 0.1 seconds, before the model starts writing.
+
+Windows, macOS and GPU acceleration have not been tested.
+
 ## Troubleshooting
 
 | Problem | Solution |
