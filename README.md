@@ -10,7 +10,7 @@
 ![FAISS](https://img.shields.io/badge/vector%20search-FAISS-blue)
 ![Ollama](https://img.shields.io/badge/LLM-Ollama-lightgrey)
 
-[Features](#key-features) · [Architecture](#system-architecture) · [Installation](#installation-and-setup) · [Usage](#usage-guide) · [API](#api-documentation) · [Testing](#testing) · [Limitations](#limitations)
+[Features](#key-features) · [Walkthrough](#walkthrough) · [Architecture](#system-architecture) · [Installation](#installation-and-setup) · [Usage](#usage-guide) · [API](#api-documentation) · [Testing](#testing) · [Limitations](#limitations)
 
 ## Overview
 
@@ -47,13 +47,15 @@ Because matching uses embeddings, a question does not have to use the document's
 - Documents and indexes persist on disk and are available after a restart
 - Documents, questions and answers stay on your machine in the default configuration. See [Privacy](#privacy) for the network connections that are made
 
-## Screenshots
+## Walkthrough
 
-The answer view is shown above. The start page:
+| | |
+|---|---|
+| **1. Start.** The start page shows whether the backend, semantic search and the model are ready.<br><br>![Start page with system status](docs/images/start-page.png) | **2. Upload.** Choose a PDF and click **Process PDF** to extract and index its text.<br><br>![A chosen PDF, ready to process](docs/images/upload.png) |
+| **3. Ask.** The question does not need the document's words. **Sources** shows the passage and its page.<br><br>![Answer with its source passage](docs/images/chat.png) | **4. Ask about a page.** Naming a page restricts the question to it.<br><br>![Explanation of page 3](docs/images/page-question.png) |
+| **5. Ask something else.** If the document does not contain the answer, the model is told to say so.<br><br>![The model states that the information is missing](docs/images/not-in-document.png) | **6. Manage.** Documents stay available until you delete them.<br><br>![Confirmation before a document is deleted](docs/images/delete.png) |
 
-![Start page with upload, document list and system status](docs/images/start-page.png)
-
-Both were taken from the running application with the `qwen2.5:3b` model and a sample document.
+The screenshots were taken from the running application with `llama3` and a sample document.
 
 ## System Architecture
 
@@ -200,6 +202,16 @@ streamlit run app_front.py
 
 **7. Open <http://127.0.0.1:8501>.** The start page shows whether the backend and the model are ready.
 
+### Notes for macOS
+
+- macOS often uses port 5000 for AirPlay Receiver. Choose another port for the backend by creating a `.env` file, which the frontend reads too:
+
+  ```bash
+  echo "FLASK_PORT=5001" >> .env
+  ```
+
+- Recent PyTorch releases support only Macs with Apple silicon, so the dependencies may not install on Intel Macs.
+
 ## Configuration
 
 Settings are in [`config.toml`](config.toml). Each can be overridden by an environment variable of the same name, or in a `.env` file (see [`.env.example`](.env.example)). Invalid values stop the backend with an explanation.
@@ -332,6 +344,10 @@ Ideas, none of them implemented:
 ## Contributing
 
 Bug reports and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
+
+## Author
+
+Created and maintained by **Ayush Kumar** ([@ayushkumar9122006](https://github.com/ayushkumar9122006)).
 
 ## License
 
