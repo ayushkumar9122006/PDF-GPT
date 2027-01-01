@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added a step-by-step walkthrough with screenshots, notes for macOS and an author section to the README.
+
 ## 1.1.0 (2026-12-26)
 
 ### Fixed
